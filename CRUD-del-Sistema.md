@@ -80,7 +80,7 @@ public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
 ````
 
 
-Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1, demas de que se tubo que agregar el toString, ya que en el metodo anterior utilizabamos el Arbol para numeros, pero con el toString podemos cambiar el Dato a un "String" por lo que ahora ya lo detecta como Trabajadores
+### Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1, demas de que se tubo que agregar el toString, ya que en el metodo anterior utilizabamos el Arbol para numeros, pero con el toString podemos cambiar el Dato a un "String" por lo que ahora ya lo detecta como Trabajadores
 
 ### Case 2:
 ### Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
