@@ -62,5 +62,7 @@ public class Trabajador extends Persona{
 }`
 
 
+### Con estas clases tendremos la informacion de los  Trabajadores para nuestro Arbol Binario, ademas podemos observar como la clase Trabajador hace herencia a la clase Persona para poder tener sus atributos.
+
 
 
