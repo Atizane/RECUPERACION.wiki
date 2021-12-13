@@ -24,7 +24,7 @@
                 break;
 ````
 
-### En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
+### Agregamos anterior a esto una lista de Trabajadores para poder consultar a algunos trabajadores sin la necesidad de Agregarlos, esto llamandolos desde el nuevoArbol, pero en este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en que se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
 
 
 
