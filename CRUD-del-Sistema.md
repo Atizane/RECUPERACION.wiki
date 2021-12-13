@@ -199,14 +199,17 @@ Random x = new Random();
         }
     }
 }
+
 ````
-````
+
+
 
 
 ### Una vez se haya eliminado o no al Trabajador, arrojara el mensaje de Consultar la lista actualizada, en caso de que la opcion sea "No" simplemente no se modifica nada en el Arbol aunmque siga apareciendo el mensaje de Consultar la lista actualizada.
 
 
-````
+
+
 ```` 
 case 4: System.out.println("Introduce el ID que desea eliminar:");
                 int idAux = Integer.parseInt(br.readLine());
@@ -227,14 +230,18 @@ case 4: System.out.println("Introduce el ID que desea eliminar:");
             default:
             System.out.println("Ingrese una opción valida");
                 break;
-        }  ````
+        }  
+
+````
 
 
 
 ### Terminamos nuestro Try Catch despues de los 4 casos agregando la excepcion, aqui es donde nos arrojara el mensaje de que la Opcion que desea utilizar no es correcta, este mensaje aparecera en cualqueira de las opciones que desee realizar el usuario de manera incorrecta, y en la parte final tenemos nuestro Menu de Opciones ya despues del Catch, como se muestra a continuacion en el Codigo.
 
 
-````}
+````
+
+}
     catch(Exception e){
         System.out.println("La opcion que desea utilizar no es correcto.");
     }
@@ -244,7 +251,9 @@ case 4: System.out.println("Introduce el ID que desea eliminar:");
         System.out.println("********** BIENVENIDO **********\n ¿Qué desea hacer?\n1.-Consultar Trabajadores\n2.-Modificar Trabajador \n3.-Agregar Trabajador\n4.-Eliminar Trabajador\n5.-SALIRl");
         System.out.println("********************************");
     }
-}````
+}
+
+````
 
 
 
