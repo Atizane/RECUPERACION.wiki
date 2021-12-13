@@ -41,7 +41,8 @@ public class Trabajador extends Persona{
 ````
 
 
-### Con estas clases tendremos la informacion de los  Trabajadores para nuestro Arbol Binario, ademas podemos observar como la clase Trabajador hace herencia a la clase Persona para poder tener sus atributos, en el Caso de Persona tenemos los datos de los Trabajadores, como seria el nombre, sus apellidos, la edad y su genero, esto porque cada Persona tiene dichos datos
+### Con estas clases tendremos la informacion de los  Trabajadores para nuestro Arbol Binario, ademas podemos observar como la clase Trabajador hace herencia a la clase Persona para poder tener sus atributos. 
+### En el Caso de Persona tenemos los datos de los Trabajadores, como seria el nombre, sus apellidos, la edad y su genero, esto porque cada Persona tiene dichos datos
 ### En la Clase Trabajador tenemos datos que requiere una Organizacion o empresa, como seria el ID, el Sueldo o el Puesto, pero al mismo tiempo tendra todos los atributos anteriormente mencionados de Persona. Al final se muestra el metodo para Mostrar la informacion del Trabajador, esto con el Override que es la parte donde se aplica la herencia y por eso se regresa el nombre, apellidos, edad y genero pese a que no se encuentran en la Clase de Trabajador
 
 
