@@ -75,7 +75,7 @@ public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
     }
 `
 
-Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1
+Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1, demas de que se tubo que agregar el toString, ya que en el metodo anterior utilizabamos el Arbol para numeros, pero con el toString podemos cambiar el Dato a un "String" por lo que ahora ya lo detecta como Trabajadores
 
 ### Case 2:
 ### Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
@@ -161,3 +161,69 @@ String puesto = (br.readLine());`
                 break;
 
 `
+
+### Case 4:
+
+### Aqui vamos a eliminar de la lista a Trabajadores, para eliminarlos debemos hacerlo mediante el ID, por lo que al inicio se solicitara el ID del Trabajador que se desee eliminar de dicha Lista
+### Para esto se abre un Doble If, en el cual el primero nos ayuda a buscar al Trabajador mediante el ID que dijite el Usuario, si dijita un ID incorrecto arroja el mensaje que el Dato no fue encontrado, Y si elije cualquiera de las dos opciones, el segundo If hara la actualizacion en el arbol con el Metodo de eliminar mediante el ID. 
+
+Metodo Eliminar en Arbol Binario:
+
+`public void eliminar(int id){
+        Nodo x = busqueda(id);
+        x.dato = null;
+        Nodo aux = new Nodo(this.raiz.izq, this.raiz.dato, this.raiz.der);
+        this.raiz = null;  
+        eliminarAux(aux);    
+    }
+    
+    public void eliminarAux(Nodo elAux){
+        if (elAux != null){
+            eliminarAux(elAux.izq);
+            if (elAux.dato != null) {
+                agregarNodo(elAux.dato);
+            }
+            eliminarAux(elAux.der);
+        }
+    }
+}`
+
+Una vez se haya eliminado o no al Trabajador, arrojara el mensaje de Consultar la lista actualizada, en caso de que la opcion sea "No" simplemente no se modifica nada en el Arbol aunmque siga apareciendo el mensaje de Consultar la lista actualizada.
+
+` case 4: System.out.println("Introduce el ID que desea eliminar:");
+                int idAux = Integer.parseInt(br.readLine());
+                if (nuevoArbol.busqueda(idAux) != null){
+                    System.out.println("Estas seguro que desea eliminar el ID #" + idAux);
+                    System.out.println("1.- Si\n2.- No");
+                    opcion = Integer.parseInt(br.readLine());
+                    if (opcion == 1)
+                    nuevoArbol.eliminar(idAux);
+                    System.out.println("Consulta tu lista actualizada...");
+                }
+                break;
+                
+                case 5:
+                System.out.println("******** HASTA LUEGO...*********");
+                control = false;
+                break;
+            default:
+            System.out.println("Ingrese una opción valida");
+                break;
+        }  `
+
+
+### Terminamos nuestro Try Catch despues de los 4 casos agregando la excepcion, aqui es donde nos arrojara el mensaje de que la Opcion que desea utilizar no es correcta, este mensaje aparecera en cualqueira de las opciones que desee realizar el usuario de manera incorrecta, y en la parte final tenemos nuestro Menu de Opciones ya despues del Catch, como se muestra a continuacion en el Codigo.
+
+`}
+    catch(Exception e){
+        System.out.println("La opcion que desea utilizar no es correcto.");
+    }
+    
+    }
+    public static void menu(){
+        System.out.println("********** BIENVENIDO **********\n ¿Qué desea hacer?\n1.-Consultar Trabajadores\n2.-Modificar Trabajador \n3.-Agregar Trabajador\n4.-Eliminar Trabajador\n5.-SALIRl");
+        System.out.println("********************************");
+    }
+}`
+
+De esta manera nuestro menu de Opciones esta funcionando correctamente para las Altas, Bajas, Consultas y Modificaciones de Trabajadores dentro del Arbol
