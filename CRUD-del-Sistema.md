@@ -42,10 +42,7 @@
 
 
 
-````public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
-        return new Nodo(ramaIzdo, (Trabajador) valor, ramaDcho);
-    }
-   
+````   
     public void inOrden(Nodo r){
         if (r!= null){
             inOrden(r.izq);
@@ -117,11 +114,11 @@ case 2:
 
 ````
 
-En este caso abrimos un If para realizar la busqueda en la lista de trabajadores y se le pregunta al usuario que trabajador desea eliminar, dependiendo de la respuesta servira nuestra funcion If, como se muestra, en el caso de que sea diferente de null (m != null) se agrega un nuevo If donde preguntamos cuales son los campos que desea modificar y aparecen nuevas opciones que el  usuario puede escoger para editar el campo de su eleccion. Por ultimo mas abajo si los trabajadores son modificados se actualiza la lista con las opciones que el usuario escogio, pero para visualizarlas se regresa al menu de opciones donde ya se puede consultar a los Trabajadores
+### En este caso abrimos un If para realizar la busqueda en la lista de trabajadores y se le pregunta al usuario que trabajador desea eliminar, dependiendo de la respuesta servira nuestra funcion If, como se muestra, en el caso de que sea diferente de null (m != null) se agrega un nuevo If donde preguntamos cuales son los campos que desea modificar y aparecen nuevas opciones que el  usuario puede escoger para editar el campo de su eleccion. Por ultimo mas abajo si los trabajadores son modificados se actualiza la lista con las opciones que el usuario escogio, pero para visualizarlas se regresa al menu de opciones donde ya se puede consultar a los Trabajadores
 
-Case 3:
+### Case 3:
 
-En el caso 3 solo debemos agregar un Trabajador nuevo, para lo cual nos pediran la informacion requerida y el usuario debera de escibir lo que se le pida.
+### En el caso 3 solo debemos agregar un Trabajador nuevo, para lo cual nos pediran la informacion requerida y el usuario debera de escibir lo que se le pida.
 
 
 
@@ -154,15 +151,18 @@ double sueldo = Double.parseDouble(br.readLine());
                 
 System.out.println("Puesto:");
                 
-String puesto = (br.readLine());````
+String puesto = (br.readLine());
 
+````
 
+````
 
 Como se puede observar en el codigo, el detalle es que debemos generar nuestro ID de manera automatica, y al generar un nuevo Trabajador debemos contemplarlo en el Arbol, por lo que debemos crear el metodo para agregarlo al Arbol y al mismo tiempo generar un ID Random con la variable Random como se muestra a continuacion.
 
+````
 
-
-````Random x = new Random();
+````
+Random x = new Random();
                 int id = 1000 + x.nextInt(8999);
                 while(idLista.contains(id)) id = 1000 + x.nextInt(8999);
 
