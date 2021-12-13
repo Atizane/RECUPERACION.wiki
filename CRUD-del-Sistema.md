@@ -2,7 +2,7 @@
 ### En nuestro main llamado Test empezaremos a realizar el menu abriendo un Try Catch, para poder agregar nuestro Switch de cada "case".
 ### Presentamos el Case 1
 
-`    
+````    
 public static void main(String[] args) throws NumberFormatException, IOException {
         try{
         BufferedReader br = new BufferedReader(
@@ -41,7 +41,7 @@ public static void main(String[] args) throws NumberFormatException, IOException
                     break;
                 }
                 control = true;
-                break;`
+                break;````
 
 ### En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
 
