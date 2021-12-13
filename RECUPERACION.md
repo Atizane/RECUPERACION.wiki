@@ -1,6 +1,7 @@
 # Bienvenido a la RECUPERACION Wiki!
 
 ### El proyecto aqui presente muestra un Sistema de Registro de Trabajadores, en donde utilizamos las Clases de Persona y Trabajador respectivamente.
+
 `package Trabajadores;
 
 public class Persona {
@@ -64,9 +65,7 @@ public class Persona {
 
     public void setGenero(String genero) {
         this.genero = genero;
-    }
-
-    
+    }   
 }`
 
 Clase Trabajador:
@@ -129,8 +128,7 @@ public class Trabajador extends Persona{
                 //nombre, apellidoPaterno,  apellidoMaterno, edad,  genero, id,  sueldo,  puesto
         return getId()+"\t"+getNombre()+" "+getApellidoPaterno()+" "+getApellidoMaterno()+" ("+getEdad()+") "+getGenero()+"  $"+getSueldo()+" ["+getPuesto()+"]";
         }
-}
-`
+}`
 
 
 
