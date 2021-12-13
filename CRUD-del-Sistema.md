@@ -35,14 +35,13 @@
                     break;
                 }
                 control = true;
-                break;``
+                break;
 
 
-En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
+### En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
 
 
 
-````
 public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
         return new Nodo(ramaIzdo, (Trabajador) valor, ramaDcho);
     }
