@@ -1,5 +1,5 @@
 # El Proyecto contiene un menu de opciones de altas, bajas, consultas y modificacion de Trabajadores con Arboles Binarios
-## En nuestro main llamado Test empezaremos a realizar el menu abriendo un Try Catch, para poder agregar nuestro Switch de cada "case".
+### En nuestro main llamado Test empezaremos a realizar el menu abriendo un Try Catch, para poder agregar nuestro Switch de cada "case".
 ### Presentamos el Case 1
 
 `    public static void main(String[] args) throws NumberFormatException, IOException {
@@ -41,3 +41,75 @@
                 }
                 control = true;
                 break;`
+
+### En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
+
+`public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
+        return new Nodo(ramaIzdo, (Trabajador) valor, ramaDcho);
+    }
+   
+    public void inOrden(Nodo r){
+        if (r!= null){
+            inOrden(r.izq);
+            System.out.println("Dato: "+ r.dato.toString());
+            inOrden(r.der);
+        }
+    }
+
+    public void preOrden (Nodo r){
+        if((Nodo)r!= null){
+            System.out.println("Dato: "+r.dato.toString());
+            preOrden(r.izq);
+            preOrden(r.der);
+        }
+    }
+
+    public void postOrden(Nodo r){
+        if(r!= null){
+            postOrden(r.izq);
+            postOrden(r.der);
+            System.out.println("Dato: "+r.dato.toString());
+        }
+    }
+`
+
+Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1
+
+### Case 2:
+### Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
+
+`case 2:
+                System.out.println("¿Que trabajador desea modificar?");
+                int datoBusqueda = Integer.parseInt(br.readLine());
+                Trabajador m = null;
+                if(nuevoArbol.busqueda(datoBusqueda) != null) m = nuevoArbol.busqueda(datoBusqueda).valorNodo();
+
+                if (m != null){
+                    System.out.println("¿Que campo desea modificar?");
+                    System.out.println("1.- Nombre\n 2. Apellido Paterno\n 3.- Apellido Materno\n 4.- Edad\n 5.- Genero\n 6.- Sueldo\n 7.- Puesto\n");
+                    opcion = Integer.parseInt(br.readLine());
+                    String newDato = "";
+                    int newEdad = 0;
+                    Double newSueldo = 0.0;
+
+                    System.out.println("Introduce el nuevo dato.");
+
+                    if (opcion == 1||opcion == 2||opcion == 3 || opcion == 5|| opcion == 7) newDato = (br.readLine());
+                    else if (opcion == 4) newEdad = Integer.parseInt(br.readLine());
+                    else if (opcion == 6) newSueldo = Double.parseDouble(br.readLine());
+
+                    switch (opcion)
+                    {
+                        case 1: m.setNombre(newDato); break;
+                        case 2: m.setApellidoPaterno(newDato); break;
+                        case 3: m.setApellidoMaterno(newDato); break;
+                        case 4: m.setEdad(newEdad); break;
+                        case 5: m.setGenero(newDato); break;
+                        case 6: m.setSueldo(newSueldo); break;
+                        case 7: m.setPuesto(newDato); break;
+                    }
+                }
+                System.out.println("----------------");
+                break;`
+
+### En este caso abrimos un If para realizar la busqueda en la lista de trabajadores y se le pregunta al usuario que trabajador desea eliminar, dependiendo de la respuesta servira nuestra funcion If, como se muestra, en el caso de que sea diferente de null (m != null) se agrega un nuevo If donde preguntamos cuales son los campos que desea modificar y aparecen nuevas opciones que el  usuario puede escoger para editar el campo de su eleccion. Por ultimo mas abajo si los trabajadores son modificados se actualiza la lista con las opciones que el usuario escogio, pero para visualizarlas se regresa al menu de opciones donde ya se puede consultar a los Trabajadores
