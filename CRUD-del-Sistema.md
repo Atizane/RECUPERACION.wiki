@@ -2,7 +2,8 @@
 ### En nuestro main llamado Test empezaremos a realizar el menu abriendo un Try Catch, para poder agregar nuestro Switch de cada "case".
 ### Presentamos el Case 1
 
-`    public static void main(String[] args) throws NumberFormatException, IOException {
+`    
+public static void main(String[] args) throws NumberFormatException, IOException {
         try{
         BufferedReader br = new BufferedReader(
             new InputStreamReader(System.in));
@@ -44,7 +45,8 @@
 
 ### En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
 
-`public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
+`
+public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
         return new Nodo(ramaIzdo, (Trabajador) valor, ramaDcho);
     }
    
@@ -78,7 +80,8 @@ Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas 
 ### Case 2:
 ### Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
 
-`case 2:
+`
+case 2:
                 System.out.println("¿Que trabajador desea modificar?");
                 int datoBusqueda = Integer.parseInt(br.readLine());
                 Trabajador m = null;
