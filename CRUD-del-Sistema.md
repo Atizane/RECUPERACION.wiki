@@ -110,7 +110,6 @@ case 2:
                 }
                 System.out.println("----------------");
                 break;
-````
 
 ````
 
@@ -155,11 +154,11 @@ String puesto = (br.readLine());
 
 ````
 
-````
 
-Como se puede observar en el codigo, el detalle es que debemos generar nuestro ID de manera automatica, y al generar un nuevo Trabajador debemos contemplarlo en el Arbol, por lo que debemos crear el metodo para agregarlo al Arbol y al mismo tiempo generar un ID Random con la variable Random como se muestra a continuacion.
 
-````
+### Como se puede observar en el codigo, el detalle es que debemos generar nuestro ID de manera automatica, y al generar un nuevo Trabajador debemos contemplarlo en el Arbol, por lo que debemos crear el metodo para agregarlo al Arbol y al mismo tiempo generar un ID Random con la variable Random como se muestra a continuacion.
+
+
 
 ````
 Random x = new Random();
@@ -178,7 +177,7 @@ Random x = new Random();
 ### Aqui vamos a eliminar de la lista a Trabajadores, para eliminarlos debemos hacerlo mediante el ID, por lo que al inicio se solicitara el ID del Trabajador que se desee eliminar de dicha Lista
 ### Para esto se abre un Doble If, en el cual el primero nos ayuda a buscar al Trabajador mediante el ID que dijite el Usuario, si dijita un ID incorrecto arroja el mensaje que el Dato no fue encontrado, Y si elije cualquiera de las dos opciones, el segundo If hara la actualizacion en el arbol con el Metodo de eliminar mediante el ID. 
 
-Metodo Eliminar en Arbol Binario:
+### Metodo Eliminar en Arbol Binario:
 
 
 
