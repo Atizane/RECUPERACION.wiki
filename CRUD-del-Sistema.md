@@ -188,7 +188,7 @@ Metodo Eliminar en Arbol Binario:
     }
 }`
 
-Una vez se haya eliminado o no al Trabajador, arrojara el mensaje de Consultar la lista actualizada, en caso de que la opcion sea "No" simplemente no se modifica nada en el Arbol aunmque siga apareciendo el mensaje de Consultar la lista actualizada.
+### Una vez se haya eliminado o no al Trabajador, arrojara el mensaje de Consultar la lista actualizada, en caso de que la opcion sea "No" simplemente no se modifica nada en el Arbol aunmque siga apareciendo el mensaje de Consultar la lista actualizada.
 
 ` case 4: System.out.println("Introduce el ID que desea eliminar:");
                 int idAux = Integer.parseInt(br.readLine());
