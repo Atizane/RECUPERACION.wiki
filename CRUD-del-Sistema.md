@@ -45,7 +45,7 @@ public static void main(String[] args) throws NumberFormatException, IOException
 
 ### En este case se puede observar como dentro del mismo switch se abre uno nuevo para las opciones en queq se quiere consultar a los Trabajadores, esto se refiere a el Orden en el que van, esto se realiza en una clase a parte donde especificamos los dierentes tipos de Ordenes para mandarlos a llamar, en nuestro caso se realizo en la Clase de Arbol Binario, como se muestra a continuacion.
 
-`
+````
 public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
         return new Nodo(ramaIzdo, (Trabajador) valor, ramaDcho);
     }
@@ -73,14 +73,14 @@ public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
             System.out.println("Dato: "+r.dato.toString());
         }
     }
-`
+````
 
 Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1, demas de que se tubo que agregar el toString, ya que en el metodo anterior utilizabamos el Arbol para numeros, pero con el toString podemos cambiar el Dato a un "String" por lo que ahora ya lo detecta como Trabajadores
 
 ### Case 2:
 ### Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
 
-`
+````
 case 2:
                 System.out.println("¿Que trabajador desea modificar?");
                 int datoBusqueda = Integer.parseInt(br.readLine());
@@ -113,7 +113,7 @@ case 2:
                     }
                 }
                 System.out.println("----------------");
-                break;`
+                break;````
 
 ### En este caso abrimos un If para realizar la busqueda en la lista de trabajadores y se le pregunta al usuario que trabajador desea eliminar, dependiendo de la respuesta servira nuestra funcion If, como se muestra, en el caso de que sea diferente de null (m != null) se agrega un nuevo If donde preguntamos cuales son los campos que desea modificar y aparecen nuevas opciones que el  usuario puede escoger para editar el campo de su eleccion. Por ultimo mas abajo si los trabajadores son modificados se actualiza la lista con las opciones que el usuario escogio, pero para visualizarlas se regresa al menu de opciones donde ya se puede consultar a los Trabajadores
 
@@ -121,7 +121,7 @@ case 2:
 
 ### En el caso 3 solo debemos agregar un Trabajador nuevo, para lo cual nos pediran la informacion requerida y el usuario debera de escibir lo que se le pida.
 
-`case 3:
+````case 3:
                 
 System.out.println("Ingrese el nombre del Trabajador: ");
                 
@@ -149,18 +149,18 @@ double sueldo = Double.parseDouble(br.readLine());
                 
 System.out.println("Puesto:");
                 
-String puesto = (br.readLine());`
+String puesto = (br.readLine());````
 
 ### Como se puede observar en el codigo, el detalle es que debemos generar nuestro ID de manera automatica, y al generar un nuevo Trabajador debemos contemplarlo en el Arbol, por lo que debemos crear el metodo para agregarlo al Arbol y al mismo tiempo generar un ID Random con la variable Random como se muestra a continuacion.
 
-`Random x = new Random();
+````Random x = new Random();
                 int id = 1000 + x.nextInt(8999);
                 while(idLista.contains(id)) id = 1000 + x.nextInt(8999);
 
                 nuevoArbol.agregarNodo(new Trabajador(nombre, apellidoPaterno, apellidoMaterno, edad, genero, id, sueldo, puesto));
                 break;
 
-`
+````
 
 ### Case 4:
 
@@ -169,7 +169,7 @@ String puesto = (br.readLine());`
 
 Metodo Eliminar en Arbol Binario:
 
-`public void eliminar(int id){
+````public void eliminar(int id){
         Nodo x = busqueda(id);
         x.dato = null;
         Nodo aux = new Nodo(this.raiz.izq, this.raiz.dato, this.raiz.der);
@@ -186,11 +186,11 @@ Metodo Eliminar en Arbol Binario:
             eliminarAux(elAux.der);
         }
     }
-}`
+}````
 
 ### Una vez se haya eliminado o no al Trabajador, arrojara el mensaje de Consultar la lista actualizada, en caso de que la opcion sea "No" simplemente no se modifica nada en el Arbol aunmque siga apareciendo el mensaje de Consultar la lista actualizada.
 
-` case 4: System.out.println("Introduce el ID que desea eliminar:");
+```` case 4: System.out.println("Introduce el ID que desea eliminar:");
                 int idAux = Integer.parseInt(br.readLine());
                 if (nuevoArbol.busqueda(idAux) != null){
                     System.out.println("Estas seguro que desea eliminar el ID #" + idAux);
@@ -209,12 +209,12 @@ Metodo Eliminar en Arbol Binario:
             default:
             System.out.println("Ingrese una opción valida");
                 break;
-        }  `
+        }  ````
 
 
 ### Terminamos nuestro Try Catch despues de los 4 casos agregando la excepcion, aqui es donde nos arrojara el mensaje de que la Opcion que desea utilizar no es correcta, este mensaje aparecera en cualqueira de las opciones que desee realizar el usuario de manera incorrecta, y en la parte final tenemos nuestro Menu de Opciones ya despues del Catch, como se muestra a continuacion en el Codigo.
 
-`}
+````}
     catch(Exception e){
         System.out.println("La opcion que desea utilizar no es correcto.");
     }
@@ -224,6 +224,6 @@ Metodo Eliminar en Arbol Binario:
         System.out.println("********** BIENVENIDO **********\n ¿Qué desea hacer?\n1.-Consultar Trabajadores\n2.-Modificar Trabajador \n3.-Agregar Trabajador\n4.-Eliminar Trabajador\n5.-SALIRl");
         System.out.println("********************************");
     }
-}`
+}````
 
 ### De esta manera nuestro menu de Opciones esta funcionando correctamente para las Altas, Bajas, Consultas y Modificaciones de Trabajadores dentro del Arbol
