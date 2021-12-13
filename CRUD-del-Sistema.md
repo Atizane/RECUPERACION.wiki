@@ -42,7 +42,7 @@
 
 
 
-public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
+``public static Nodo nuevoArbol(Nodo ramaIzdo, Object valor, Nodo ramaDcho) {
         return new Nodo(ramaIzdo, (Trabajador) valor, ramaDcho);
     }
    
