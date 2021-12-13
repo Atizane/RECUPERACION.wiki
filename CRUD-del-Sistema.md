@@ -121,22 +121,35 @@ case 2:
 
 ### En el caso 3 solo debemos agregar un Trabajador nuevo, para lo cual nos pediran la informacion requerida y el usuario debera de escibir lo que se le pida.
 
-`
-case 3:
-                System.out.println("Ingrese el nombre del Trabajador: ");
-                String nombre = (br.readLine());
-                System.out.println("Ingrese el apellido paterno:");
-                String apellidoPaterno = (br.readLine());
-                System.out.println("Ingrese el apellido materno:");
-                String apellidoMaterno = (br.readLine());
-                System.out.println("Ingrese su edad actual:");
-                int edad = Integer.parseInt(br.readLine());
-                System.out.println("Masculino o Femenino:");
-                String genero = (br.readLine());
-                System.out.println("Sueldo:");
-                double sueldo = Double.parseDouble(br.readLine());
-                System.out.println("Puesto:");
-                String puesto = (br.readLine());`
+`case 3:
+                
+System.out.println("Ingrese el nombre del Trabajador: ");
+                
+String nombre = (br.readLine());
+                
+System.out.println("Ingrese el apellido paterno:");
+                
+String apellidoPaterno = (br.readLine());
+                
+System.out.println("Ingrese el apellido materno:");
+                
+String apellidoMaterno = (br.readLine());
+                
+System.out.println("Ingrese su edad actual:");
+                
+int edad = Integer.parseInt(br.readLine());
+                
+System.out.println("Masculino o Femenino:");
+                
+String genero = (br.readLine());
+                
+System.out.println("Sueldo:");
+                
+double sueldo = Double.parseDouble(br.readLine());
+                
+System.out.println("Puesto:");
+                
+String puesto = (br.readLine());`
 
 ### Como se puede observar en el codigo, el detalle es que debemos generar nuestro ID de manera automatica, y al generar un nuevo Trabajador debemos contemplarlo en el Arbol, por lo que debemos crear el metodo para agregarlo al Arbol y al mismo tiempo generar un ID Random con la variable Random como se muestra a continuacion.
 
