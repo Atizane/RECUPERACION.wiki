@@ -226,4 +226,4 @@ Metodo Eliminar en Arbol Binario:
     }
 }`
 
-De esta manera nuestro menu de Opciones esta funcionando correctamente para las Altas, Bajas, Consultas y Modificaciones de Trabajadores dentro del Arbol
+### De esta manera nuestro menu de Opciones esta funcionando correctamente para las Altas, Bajas, Consultas y Modificaciones de Trabajadores dentro del Arbol
