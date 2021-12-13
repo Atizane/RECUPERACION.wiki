@@ -72,10 +72,10 @@
 ````
 
 
-Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1, demas de que se tubo que agregar el toString, ya que en el metodo anterior utilizabamos el Arbol para numeros, pero con el toString podemos cambiar el Dato a un "String" por lo que ahora ya lo detecta como Trabajadores
+### Aqui se puede observar el "inOrden" "preOrden" y "postOrden" que son las formas en ques e puede consultar la lista de los Trabajadores para el Case 1, demas de que se tubo que agregar el toString, ya que en el metodo anterior utilizabamos el Arbol para numeros, pero con el toString podemos cambiar el Dato a un "String" por lo que ahora ya lo detecta como Trabajadores
 
-Case 2:
-Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
+### Case 2:
+### Este nos va a servir para poder modificar la informacion de los Trabajadores dentro de nuestra Lista y lo encontramos en el codigo de la siguiente manera.
 
 
 
@@ -112,9 +112,10 @@ case 2:
                     }
                 }
                 System.out.println("----------------");
-                break;````
+                break;
+````
 
-
+````
 
 En este caso abrimos un If para realizar la busqueda en la lista de trabajadores y se le pregunta al usuario que trabajador desea eliminar, dependiendo de la respuesta servira nuestra funcion If, como se muestra, en el caso de que sea diferente de null (m != null) se agrega un nuevo If donde preguntamos cuales son los campos que desea modificar y aparecen nuevas opciones que el  usuario puede escoger para editar el campo de su eleccion. Por ultimo mas abajo si los trabajadores son modificados se actualiza la lista con las opciones que el usuario escogio, pero para visualizarlas se regresa al menu de opciones donde ya se puede consultar a los Trabajadores
 
@@ -124,7 +125,8 @@ En el caso 3 solo debemos agregar un Trabajador nuevo, para lo cual nos pediran 
 
 
 
-````case 3:
+````
+case 3:
                 
 System.out.println("Ingrese el nombre del Trabajador: ");
                 
