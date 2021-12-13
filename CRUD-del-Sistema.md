@@ -140,8 +140,7 @@ case 3:
 
 ### Como se puede observar en el codigo, el detalle es que debemos generar nuestro ID de manera automatica, y al generar un nuevo Trabajador debemos contemplarlo en el Arbol, por lo que debemos crear el metodo para agregarlo al Arbol y al mismo tiempo generar un ID Random con la variable Random como se muestra a continuacion.
 
-`
-Random x = new Random();
+`Random x = new Random();
                 int id = 1000 + x.nextInt(8999);
                 while(idLista.contains(id)) id = 1000 + x.nextInt(8999);
 
